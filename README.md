@@ -32,3 +32,7 @@ See `docs/JOB-FORMAT.md` and `tools/Sign-BusJob.ps1`.
 Working design + reference implementation for the gate. Not a drop-in binary replacement for the full Windows shell; it is the security model layer you can wire into the existing hub.
 
 Human final call. Local only. Your account, your key, your policy.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
